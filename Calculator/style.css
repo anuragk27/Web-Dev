@@ -1,0 +1,94 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    /* height: 100vh; */
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.container{
+    /* align-items: center; */
+    width: 350px;
+    height: 435px;
+    border: 4px solid black;
+    background-color: #dad7d7;
+    border-radius: 5px;
+}
+
+.display{
+    /* text-align:right; */
+    margin-left: 12px;
+    margin-top: 10px;
+    width: 320px;
+    height: 70px;
+    border: 4px solid black;
+    background-color: #ffffff;
+}
+
+.container1{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.container2{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.container4{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.container5{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* flex: 1; */
+}
+
+button{
+    width: 75px;
+    height: 55px;
+    font-weight: 500;
+    font-size: 22px;
+    border: 2px solid black;
+    border-radius: 4px;
+}
+
+button:active{
+    cursor: pointer;
+    background: #ada9a9;
+}
+
+#del{
+    background-color: red;
+}
+
+#del:active{
+    background-color: rgb(250, 116, 116);
+}
+
+#equal{
+    background-color: rgb(148, 148, 154);
+}
+
+#equal:active{
+    background-color:#ada9a9;
+}
+
+.container3 button{
+    width: 320px;
+    height: 55px;
+}

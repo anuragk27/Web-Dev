@@ -1,0 +1,41 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.display{
+    text-align: center;
+    width:150px;
+    height:150px;
+    border: 2px solid black;
+    border-radius: 50%;
+    line-height: 160px; 
+}
+
+#red{
+    background: red;
+    color: black;
+    height: 40px;
+    width: 50px;
+}
+
+#yellow{
+    background: yellow;
+    color: black;
+    height: 40px;
+    width: 60px;
+}
+
+#green{
+    background: green;
+    color: black;
+    height: 40px;
+    width: 50px;
+}

@@ -1,0 +1,48 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100hv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.display{
+    text-align: center;
+
+}
+
+.container h1{
+    color: rgb(255, 149, 0);
+    font-weight: 900;
+    text-decoration: underline;
+}
+
+button{
+    height: 40px;
+    width: 120px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+#plus{
+    background: green;
+    color: white;
+}
+
+#minus{
+    background: red;
+    color: white;
+}
+
+#reset{
+    background: blue;
+    color: white;
+}
+
+#counter{
+    margin: 50px; 
+}
